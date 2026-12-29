@@ -1,0 +1,8 @@
+target,feasible,plan,intervention_cost,on_time_pct,total_cost
+90,True,surge_capacity + treasury_staff,21000.0,96.77760068976131,34592.47577415525
+92,True,surge_capacity + treasury_staff,21000.0,96.77760068976131,34592.47577415525
+94,True,surge_capacity + treasury_staff,21000.0,96.77760068976131,34592.47577415525
+95,True,surge_capacity + treasury_staff,21000.0,96.77760068976131,34592.47577415525
+96,True,surge_capacity + treasury_staff,21000.0,96.77760068976131,34592.47577415525
+97,True,extended_coverage + surge_capacity + treasury_staff,28500.0,97.0430466571621,40946.44408863014
+98,False,UNACHIEVABLE,,,
